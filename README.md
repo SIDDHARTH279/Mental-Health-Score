@@ -254,8 +254,8 @@ This application produces a model-based estimate from the patterns represented i
 
 **Siddharth Tyagi**
 
-- GitHub: [@SIDDHARTH279](https://github.com/SIDDHARTH279)
-- Project: [Mental Health Score](https://github.com/SIDDHARTH279/Mental-Health-Score)
+- GitHub: [@SIDDHARTH279](https://github.com/SIDDHARTH279/Mental-Health-Score)
+- Live Project: [Mental Health Score](https://mental-health-score-1-qjyi.onrender.com/)
 
 ---
 
